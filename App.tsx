@@ -5,7 +5,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text>JonnierCrack</Text>
-     
+      <Text>Este mensaje viene de una rama feature</Text>
     </View>
   );
 }
