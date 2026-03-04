@@ -6,6 +6,7 @@ export default function App() {
     <View style={styles.container}>
       <Text>JonnierCrack</Text>
       <Text>Este mensaje viene de una rama feature</Text>
+      <Text>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque ea saepe facere architecto quidem officia fuga iste aliquam modi quae aspernatur nisi repellendus, praesentium doloribus incidunt molestias. Assumenda, laboriosam nam.</Text>
     </View>
   );
 }
